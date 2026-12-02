@@ -1,0 +1,7 @@
+{
+  "title": "River gauge will read below 115cm",
+  "statement": "The gauge at the bridge will read below 115cm at the deadline height.",
+  "source_url": "https://example.org/gauge",
+  "criteria": "Official gauge reading at the deadline is below 115cm.",
+  "resolve_in_blocks": 20000
+}
