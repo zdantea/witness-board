@@ -34,7 +34,7 @@ import urllib.request
 
 RPC = "https://rpc.latest.testnets.gno.land:443"
 CHAIN_ID = "onyx-1"
-DEFAULT_REALM = "gno.land/r/g1REPLACE_WITH_DEPLOYER/witnessboard"
+DEFAULT_REALM = "gno.land/r/g16exnfut3x8xvzf52vzu5mzwfc04jtq6cqkn4ar/witnessboard"
 
 
 def current_height(rpc: str) -> int:
