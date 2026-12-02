@@ -19,6 +19,17 @@ Built for the [Gnome Tavern Hackathon](https://dorahacks.io/hackathon/gnome-tave
 - **Network:** Onyx testnet, chain ID `onyx-1`, RPC `https://rpc.latest.testnets.gno.land:443`.
   Get free test GNOT from https://faucet.gno.land.
 
+### Live deployment evidence (Onyx, 2 Dec 2026)
+
+- Deploy (`addpkg`) at height **1573379**, tx `pqnRlvtrljCCjiloUJfE/ZXkw5+jxLw8LVAbAKplTBg=`;
+  package enabled by GPAS seconds later.
+- Seeded demo (heights 1573413–1573422): claim #1 (Onyx chain ID fact) **confirmed**,
+  claim #2 (Rhine gauge at Kaub below 115cm on 3 Dec 2026 12:00 UTC) **open** — it is
+  resolved with the real PEGELONLINE reading at the cutoff,
+  claim #3 ("$20K total pool" headline) **refuted** against the official rules
+  ($40,000 total: $10,000 upfront across 16 projects + up to $30,000 Builder Retention).
+- Read it back: `gnokey query vm/qeval -data "gno.land/r/g16exnfut3x8xvzf52vzu5mzwfc04jtq6cqkn4ar/witnessboard.ClaimSummary(2)" -remote https://rpc.latest.testnets.gno.land:443`
+
 ## How it works
 
 1. **Post a claim** — a statement, a source link, the criteria that would
